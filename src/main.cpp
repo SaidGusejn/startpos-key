@@ -49,7 +49,6 @@ static StartPosObject* placeStartPos(LevelEditorLayer* ed, CCPoint pos, SPState 
         s->m_mirrorMode = lvl->m_mirrorMode;
         s->m_rotateGameplay = lvl->m_rotateGameplay;
         s->m_reverseGameplay = lvl->m_reverseGameplay;
-        s->m_freeMode = lvl->m_freeMode;
         s->m_resetCamera = lvl->m_resetCamera;
     }
 
