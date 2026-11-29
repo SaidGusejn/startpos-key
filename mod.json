@@ -1,17 +1,26 @@
 {
-	"geode": "6.1.0",
+	"geode": "5.11.2",
 	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
+		"win": "2.2081"
 	},
 	"id": "yanecri.startpos-key",
 	"name": "StartPos Key",
-	"version": "v1.0.0",
+	"version": "v1.1.0",
 	"developer": "yanecri",
-	"description": "",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
+	"description": "Press a key to place a StartPos with the current gamemode, size, speed, gravity and dual state.",
+	"settings": {
+		"place-key": {
+			"type": "keybind",
+			"name": "StartPos key",
+			"description": "Key that places a StartPos. If this is left empty, Numpad 5 is used (works with NumLock on or off).",
+			"category": "universal",
+			"default": []
+		},
+		"startpos-at-checkpoints": {
+			"type": "bool",
+			"name": "StartPos at checkpoints",
+			"description": "Place StartPos objects at the positions of your practice-mode checkpoints instead of at the player.",
+			"default": false
+		}
 	}
 }
