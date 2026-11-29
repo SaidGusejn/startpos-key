@@ -86,7 +86,7 @@ static void exportCode(PlayLayer* pl) {
                 auto obj = cp->m_physicalCheckpointObject;
                 if (!pc || !obj) continue;
                 add(obj->getPosition(), modeOf(pc), pc->m_isUpsideDown,
-                    pc->m_speed, mini, cp->m_gameState.m_isDualMode);
+                    p1->m_playerSpeed, mini, cp->m_gameState.m_isDualMode);
             }
         }
     } else {
